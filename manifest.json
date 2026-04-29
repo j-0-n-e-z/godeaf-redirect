@@ -1,0 +1,11 @@
+{
+	"manifest_version": 3,
+	"name": "GoDeaf Auto Date",
+	"version": "1.0",
+	"description": "Redirects godeaf.one to correct date subdomain",
+	"permissions": ["webNavigation"],
+	"host_permissions": ["*://*.godeaf.one/*"],
+	"background": {
+		"service_worker": "background.js"
+	}
+}
